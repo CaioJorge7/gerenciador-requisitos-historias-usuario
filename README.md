@@ -2,6 +2,8 @@
 
 Protótipo acadêmico com frontend **React + TypeScript + Vite** e API **FastAPI + SQLAlchemy + Alembic + PostgreSQL**. Implementa autenticação com sessão no servidor, projetos, Product Backlog, Sprint Backlogs, épicos, histórias, critérios, Story Points, MoSCoW e cálculo RICE.
 
+Protótipo realizado por 4 colaboradores.
+
 **Atenção:** esta entrega contém **código-fonte executável** e testes do backend, não uma aplicação já hospedada. Para rodar na sua máquina é necessário instalar Python, Node.js, PostgreSQL e dependências. As telas ainda precisam ser compiladas e verificadas no navegador do seu Windows.
 
 ## Início rápido no Windows
